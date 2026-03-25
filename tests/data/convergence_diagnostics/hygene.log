@@ -1,0 +1,156 @@
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 100 a/c_s, then every 99999 a/c_s)
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time: 0.0 a/c_s
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Triggering analysis at t=100.0 a/c_s (trigger at 100).
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 1/2).
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 2/2).
+2026-03-24 13:23:05 [INFO] hygene.convergence_monitor: Simulation appears finished at t=100.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 100 a/c_s, then every 99999 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 0.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=100.0 a/c_s (trigger at 100).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 1/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 2/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation appears finished at t=100.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 100 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=100.0 a/c_s (trigger at 100).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 200.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=200.0 a/c_s (trigger at 200).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=300.0 a/c_s (trigger at 300).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (300.0 a/c_s, stale 1/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (300.0 a/c_s, stale 2/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation appears finished at t=300.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (500.0 a/c_s, stale 1/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (500.0 a/c_s, stale 2/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation appears finished at t=500.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (550.0 a/c_s, stale 1/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (550.0 a/c_s, stale 2/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation appears finished at t=550.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Running final analysis at t=550.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=550.0 a/c_s (trigger at 600).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 600.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=600.0 a/c_s (trigger at 500).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: converged
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Converged! Stopping monitor.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 200 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 600.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring interrupted by user.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Running final analysis at t=600.0 a/c_s.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Triggering analysis at t=600.0 a/c_s (trigger at 700).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring interrupted by user.
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (50.0 a/c_s, stale 1/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation time unchanged (50.0 a/c_s, stale 2/2).
+2026-03-24 13:23:13 [INFO] hygene.convergence_monitor: Simulation appears finished at t=50.0 a/c_s.
+2026-03-24 13:25:11 [INFO] hygene.convergence_analysis: GMM saturation onset detected at 200.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 100 a/c_s, then every 99999 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 0.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=100.0 a/c_s (trigger at 100).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 1/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (100.0 a/c_s, stale 2/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation appears finished at t=100.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 100 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 100.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=100.0 a/c_s (trigger at 100).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 200.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=200.0 a/c_s (trigger at 200).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=300.0 a/c_s (trigger at 300).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (300.0 a/c_s, stale 1/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 300.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (300.0 a/c_s, stale 2/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation appears finished at t=300.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (500.0 a/c_s, stale 1/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (500.0 a/c_s, stale 2/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation appears finished at t=500.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (550.0 a/c_s, stale 1/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 550.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (550.0 a/c_s, stale 2/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation appears finished at t=550.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Running final analysis at t=550.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=550.0 a/c_s (trigger at 600).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 600.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=600.0 a/c_s (trigger at 500).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: converged
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Converged! Stopping monitor.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 200 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 500.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=500.0 a/c_s (trigger at 500).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 600.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring interrupted by user.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Running final analysis at t=600.0 a/c_s.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Triggering analysis at t=600.0 a/c_s (trigger at 700).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Status: uncertain
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring interrupted by user.
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Monitoring /home/devuser/hygene/tests/data (first analysis at 500 a/c_s, then every 100 a/c_s)
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (50.0 a/c_s, stale 1/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time: 50.0 a/c_s
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation time unchanged (50.0 a/c_s, stale 2/2).
+2026-03-24 13:26:15 [INFO] hygene.convergence_monitor: Simulation appears finished at t=50.0 a/c_s.

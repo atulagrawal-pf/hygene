@@ -1,0 +1,9 @@
+2026-03-24 13:10:24 [INFO] hygene.convergence_analysis: GMM saturation onset detected at 200.0 a/c_s
+2026-03-24 13:10:24 [INFO] hygene.convergence_analysis: Report saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_report.txt
+2026-03-24 13:11:09 [INFO] hygene.convergence_analysis: Result JSON saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_result.json
+2026-03-24 13:12:13 [INFO] hygene.convergence_analysis: GMM saturation onset detected at 200.0 a/c_s
+2026-03-24 13:12:13 [INFO] hygene.convergence_analysis: Report saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_report.txt
+2026-03-24 13:12:20 [INFO] hygene.convergence_analysis: Result JSON saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_result.json
+2026-03-24 13:26:18 [INFO] hygene.convergence_analysis: GMM saturation onset detected at 200.0 a/c_s
+2026-03-24 13:26:18 [INFO] hygene.convergence_analysis: Report saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_report.txt
+2026-03-24 13:26:25 [INFO] hygene.convergence_analysis: Result JSON saved to: /home/devuser/hygene/tests/convergence_diagnostics/convergence_result.json

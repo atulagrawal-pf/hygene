@@ -1,0 +1,69 @@
+# hyGENE default convergence settings.
+#
+# Copy this file and modify only the values you want to change.
+# Any field omitted will use the default value shown here.
+#
+# Usage:
+#   pants run beta/hyGENE/cli.py -- analyze /path/to/gene/output --settings my_settings.yaml
+#   pants run beta/hyGENE/cli.py -- monitor /path/to/gene/output --settings my_settings.yaml
+
+# --- Species configuration ---
+# Map species index to label. Set to null to auto-detect from the nrg file.
+species: null
+# species:
+#   0: "Electrons"
+#   1: "Ions"
+
+# --- Statistical test thresholds ---
+min_correlation_times: 10        # Minimum independent samples for convergence
+max_relative_std: 0.20           # Maximum acceptable SEM/RMS (20%)
+p_value_threshold: 0.05          # Stationarity test p-value (higher = more lenient)
+
+# --- Transient exclusion ---
+# Set to null for auto-detection via GMM, or a float for a fixed cutoff in a/c_s.
+exclude_initial_time: null
+
+# --- Field selection ---
+# List of field names to analyze. Set to null to analyze all 10 nrg fields.
+fields: null
+
+# --- Scoring: field importance ---
+# Which fields matter for convergence scoring. Fields not listed are excluded.
+# Values: "critical" or "nice_to_have"
+field_importance:
+  electrostatic_particle_flux: critical
+  electrostatic_heat_flux: critical
+  squared_parallel_velocity_fluctuations: nice_to_have
+  squared_parallel_temperature_fluctuations: nice_to_have
+  squared_perpendicular_temperature_fluctuations: nice_to_have
+
+# --- Scoring: weights ---
+field_weights:
+  critical_weight: 3.0
+  nice_to_have_weight: 1.0
+
+# --- Scoring: thresholds ---
+converged_threshold: 0.60        # Score >= this -> CONVERGED
+uncertain_threshold: 0.40        # Score < this -> NOT_CONVERGED
+
+# --- Output ---
+save_plot: true
+show_plot: false
+print_report: true
+save_results: true
+output_dir: null                 # null = use the GENE output directory
+
+# --- Visual verification (requires ANTHROPIC_API_KEY) ---
+use_visual_verification: false
+
+# --- Wavelet analysis ---
+# Set to null to disable wavelet spectrograms.
+wavelet:
+  scale_range: null              # null = auto, or [min_period, max_period] in a/c_s
+
+# --- Monitoring settings (only used with the 'monitor' command) ---
+monitoring:
+  poll_interval_seconds: 30.0    # How often to check the nrg file
+  min_simulation_time: 500.0     # First analysis trigger (a/c_s)
+  recheck_every_time: 100.0      # Re-analyze interval (a/c_s)
+  stop_on_converged: false       # Stop loop when CONVERGED

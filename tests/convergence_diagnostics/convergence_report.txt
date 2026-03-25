@@ -1,0 +1,62 @@
+
+╔════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                                                    ║
+║     ██╗  ██╗██╗   ██╗ ██████╗ ███████╗███╗   ██╗███████╗    ┌─────────────────────────────────┐                    ║
+║     ██║  ██║╚██╗ ██╔╝██╔════╝ ██╔════╝████╗  ██║██╔════╝    │ ∼∼∼  get your GENE in order  ∼∼∼│                    ║
+║     ███████║ ╚████╔╝ ██║  ███╗█████╗  ██╔██╗ ██║█████╗      │  ∼∼  turbulence convergence  ∼∼ │                    ║
+║     ██╔══██║  ╚██╔╝  ██║   ██║██╔══╝  ██║╚██╗██║██╔══╝      │   ∼      analysis tool       ∼  │                    ║
+║     ██║  ██║   ██║   ╚██████╔╝███████╗██║ ╚████║███████╗    └─────────────────────────────────┘                    ║
+║     ╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚══════╝            ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼                          ║
+║                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+
+========================================================================================================================
+CONVERGENCE REPORT (Detailed Metrics)
+========================================================================================================================
+
+Convergence Criteria:
+  • Minimum correlation times: 10
+  • Maximum relative SEM: 20.0%
+  • Exclude initial time: auto-detect (GMM) → 200.0 a/c_s
+  • Maximum relative drift: 20% (for stationarity test)
+
+Overall Status: CONVERGED
+
+------------------------------------------------------------------------------------------------------------------------
+ELECTRONS
+------------------------------------------------------------------------------------------------------------------------
+Field                                         Stationary      Corr Times      Rel. SEM        Score     
+------------------------------------------------------------------------------------------------------------------------
+squared_density_fluctuations                  ✗ No            ✗ 1/10          ✓ 14.4%         33% (1/3)
+squared_parallel_velocity_fluctuations        ✓ Yes           ✓ 16/10         ✓ 19.3%         100% (3/3)
+squared_parallel_temperature_fluctuations     ✓ Yes           ✗ 4/10          ✓ 4.3%          67% (2/3)
+squared_perpendicular_temperature_fluctuations ✓ Yes           ✗ 4/10          ✓ 4.1%          67% (2/3)
+electrostatic_particle_flux                   ✓ Yes           ✓ 20/10         ✗ 27.7%         67% (2/3)
+electromagnetic_particle_flux                 ✗ No            ✗ 2/10          ✗ 87.9%         0% (0/3)
+electrostatic_heat_flux                       ✓ Yes           ✓ 26/10         ✓ 11.7%         100% (3/3)
+electromagnetic_heat_flux                     ✓ Yes           ✓ 23/10         ✗ 21.1%         67% (2/3)
+electrostatic_momentum_flux                   ✓ Yes           ✓ 26/10         ✗ 27.2%         67% (2/3)
+electromagnetic_momentum_flux                 ✗ No            ✗ 5/10          ✗ 52.7%         0% (0/3)
+------------------------------------------------------------------------------------------------------------------------
+IONS
+------------------------------------------------------------------------------------------------------------------------
+Field                                         Stationary      Corr Times      Rel. SEM        Score     
+------------------------------------------------------------------------------------------------------------------------
+squared_density_fluctuations                  ✗ No            ✗ 1/10          ✓ 14.4%         33% (1/3)
+squared_parallel_velocity_fluctuations        ✓ Yes           ✗ 3/10          ✓ 6.4%          67% (2/3)
+squared_parallel_temperature_fluctuations     ✓ Yes           ✗ 3/10          ✓ 8.0%          67% (2/3)
+squared_perpendicular_temperature_fluctuations ✓ Yes           ✗ 3/10          ✓ 7.6%          67% (2/3)
+electrostatic_particle_flux                   ✓ Yes           ✓ 20/10         ✗ 27.7%         67% (2/3)
+electromagnetic_particle_flux                 ✗ No            ✗ 2/10          ✗ 87.9%         0% (0/3)
+electrostatic_heat_flux                       ✓ Yes           ✓ 20/10         ✓ 5.6%          100% (3/3)
+electromagnetic_heat_flux                     ✗ No            ✗ 1/10          ✗ 34.3%         0% (0/3)
+electrostatic_momentum_flux                   ✓ Yes           ✓ 25/10         ✗ 26.4%         67% (2/3)
+electromagnetic_momentum_flux                 ✓ Yes           ✓ 19/10         ✗ 32.4%         67% (2/3)
+========================================================================================================================
+
+Legend:
+  Stationary: Whether time series has no significant trend (after excluding transient)
+  Corr Times: Number of autocorrelation times (need ≥10 for good statistics)
+  Rel. SEM: SEM/RMS — fractional uncertainty in the mean (need <20%)
+========================================================================================================================
